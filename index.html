@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vibe Post — AI 多平台内容分发与改写工具</title>
+<style>
+  :root {
+    --bg: #070d13;
+    --panel: #0f1a26;
+    --text: #e6eef5;
+    --muted: #8fa3b5;
+    --accent: #38bdf8;
+    --accent2: #5eead4;
+    --border: #1c2f42;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, "PingFang SC", "Helvetica Neue", "Microsoft YaHei", sans-serif;
+    line-height: 1.7;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+  header {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 24px 0;
+  }
+  .logo { font-weight: 700; font-size: 18px; letter-spacing: 0.5px; }
+  .logo em { color: var(--accent); font-style: normal; }
+  .tag { color: var(--muted); font-size: 13px; }
+  .hero { padding: 72px 0 56px; text-align: center; }
+  .hero h1 {
+    font-size: 42px; line-height: 1.25; font-weight: 800;
+    background: linear-gradient(120deg, #38bdf8, #5eead4);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+    margin-bottom: 16px;
+  }
+  .hero p { color: var(--muted); font-size: 17px; max-width: 640px; margin: 0 auto; }
+  .badge {
+    display: inline-block; margin-bottom: 20px; padding: 6px 14px;
+    border: 1px solid var(--border); border-radius: 999px;
+    color: var(--accent2); font-size: 13px;
+  }
+  section { padding: 40px 0; }
+  h2 { font-size: 22px; margin-bottom: 24px; }
+  h2 .num { color: var(--accent); margin-right: 8px; font-family: ui-monospace, monospace; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+  .card {
+    background: var(--panel); border: 1px solid var(--border);
+    border-radius: 14px; padding: 22px;
+  }
+  .card h3 { font-size: 16px; margin-bottom: 8px; }
+  .card p { color: var(--muted); font-size: 14px; }
+  .card .icon { font-size: 22px; margin-bottom: 10px; }
+  .steps { list-style: none; }
+  .steps li {
+    display: flex; gap: 14px; padding: 14px 0;
+    border-bottom: 1px solid var(--border); color: var(--muted); font-size: 15px;
+  }
+  .steps li b { color: var(--text); font-weight: 600; }
+  footer {
+    margin-top: 48px; padding: 28px 0; border-top: 1px solid var(--border);
+    color: var(--muted); font-size: 13px; text-align: center;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">Vibe <em>Post</em></div>
+    <div class="tag">AI 多平台内容分发与改写工具</div>
+  </header>
+
+  <div class="hero">
+    <span class="badge">One Post, Every Platform</span>
+    <h1>一次创作<br>全平台分发</h1>
+    <p>写好一篇内容，AI 自动改写成适配微信公众号、视频号、小红书、X、Telegram 等平台风格的版本，一键定时分发，一个人运营全矩阵。</p>
+  </div>
+
+  <section>
+    <h2><span class="num">01</span>解决什么问题</h2>
+    <ul class="steps">
+      <li><b>痛点：</b>每个内容平台有自己的文风、排版与标题习惯，同一篇内容多平台分发需要大量重复劳动。</li>
+      <li><b>代价：</b>小团队养不起内容矩阵团队；出海时还要面对多语言本地化的高成本。</li>
+      <li><b>方案：</b>Vibe Post 用 AI 完成平台风格改写、多语言翻译与排版适配，一键分发到全平台。</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="num">02</span>核心功能</h2>
+    <div class="grid">
+      <div class="card">
+        <div class="icon">✍️</div>
+        <h3>平台风格改写</h3>
+        <p>同一主题自动生成公众号长文、小红书种草贴、X 短推文等各平台版本。</p>
+      </div>
+      <div class="card">
+        <div class="icon">🌏</div>
+        <h3>多语言出海适配</h3>
+        <p>中英日等多语言本地化改写，让内容出海不再依赖翻译团队。</p>
+      </div>
+      <div class="card">
+        <div class="icon">🚀</div>
+        <h3>一键定时分发</h3>
+        <p>接入主流平台 API，批量定时发布，矩阵运营可视化。</p>
+      </div>
+      <div class="card">
+        <div class="icon">📊</div>
+        <h3>分发数据回收</h3>
+        <p>统一回收各平台阅读、互动数据，指导下一轮内容策略。</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="num">03</span>目标用户</h2>
+    <div class="grid">
+      <div class="card">
+        <div class="icon">🧑‍🎨</div>
+        <h3>AI 创作者</h3>
+        <p>以内容为生的一人公司与独立创作者，把运营成本压缩到最低。</p>
+      </div>
+      <div class="card">
+        <div class="icon">🏢</div>
+        <h3>内容团队</h3>
+        <p>需要多平台矩阵运营的小团队，用工具替代重复人力。</p>
+      </div>
+      <div class="card">
+        <div class="icon">🛫</div>
+        <h3>出海品牌</h3>
+        <p>进入海外市场的内容本地化与社媒分发需求。</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="num">04</span>基于亚马逊云科技的技术方案</h2>
+    <ul class="steps">
+      <li><b>Amazon Bedrock</b> — 平台风格改写、多语言翻译与标题生成</li>
+      <li><b>Lambda + API Gateway</b> — 分发调度与各平台 API 接入</li>
+      <li><b>Amazon DynamoDB</b> — 多平台账号、内容状态与分发记录</li>
+      <li><b>Amazon S3 + CloudFront</b> — 图片素材托管与全球加速访问</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="num">05</span>出海计划</h2>
+    <div class="card">
+      <h3>Born Global</h3>
+      <p>产品界面原生中英双语，首发支持 X、Telegram 等海外平台；依托 AWS 全球基础设施，为全球华人创作者与出海品牌提供就近接入、低延迟的内容分发服务。</p>
+    </div>
+  </section>
+
+  <footer>© 2026 Vibe Post · AI 多平台内容分发与改写工具</footer>
+</div>
+</body>
+</html>
